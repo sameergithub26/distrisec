@@ -1,0 +1,10 @@
+{
+  "name": "@distrisec/ml-anomaly",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": { "build": "tsc -b", "test": "vitest run", "clean": "rimraf dist *.tsbuildinfo" },
+  "dependencies": { "@distrisec/shared": "*", "@distrisec/event-pipeline": "*" },
+  "devDependencies": { "@distrisec/risk-engine": "*", "@distrisec/threat-detection": "*" }
+}
